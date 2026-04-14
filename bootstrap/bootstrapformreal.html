@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>REAL FORM</title>
+	<link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+</head>
+<body>
+<!--1st div -->	<div class="container-fluid">
+<!--2nd div -->		<div class="row">
+<!--3rd div -->	 <div class="col-sm-12 col-md-6 col-lg-6 col-xl-6">
+			<form>
+				<div class="mb-3">
+
+					<label for="name" class="form-label">First Name</label>
+					<input type="name" name="fname" class="form-control" id="email" placeholder="Enter your first name">
+
+				</div>
+
+				<div class="mb-3">
+					<label for="password" class="form-label">Password</label>
+					<input type="password" name="pass" class="form-control w-75" id="password">
+				</div>
+
+				<button type="submit" class="btn btn-primary ">Submit</button>
+
+				</form>		
+
+				<h2>Bootstrap tooltip example</h2>
+				<button class="btn btn-primary me-3  "  data-bs-toggle="tooltip" data-bs-placement="top" title="Save changes"   >Save</button>
+
+				<div class="dropdown">
+					<button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+						choose one of the option
+					</button>
+
+					<ul class="dropdown-menu">
+						<li><a href="#" class="dropdown-item">HTML</a></li>
+						<li><a href="#" class="dropdown-item">CSS</a></li>
+						<li><a href="#" class="dropdown-item">BOOTSTRAP</a></li>
+						<li><a href="#" class="dropdown-item">PHP</a></li>
+						<li><a href="#" class="dropdown-item">JAVASCRIPT </a></li>
+						<li><a href="#" class="dropdown-item">LARAVEL</a></li>
+
+					</ul>
+				</div>
+
+
+
+
+
+
+
+<!--3rd div -->	  </div>
+
+<!--4th main div-->	<div class="col-sm-12 col-md-6 col-lg-6 col-xl-6">
+				
+				<form>
+					<input type="text" class="form-control" placeholder="your name" name="">
+					<input type="email" name="" class="form-control">
+					<textarea class="form-control" rows="4">
+				
+					</textarea>
+
+					<select class="form-select">
+						<option>Select option</option>
+						<option>Another option</option>
+					</select>
+
+					<label class="form-label">Full name</label>
+
+					<div class="row">
+						<div class="col-md-4">
+							<label class="form-label">First Name</label>
+							<input type="text" name="fname" class="form-control">
+						</div>
+
+						<div class="col-md-4">
+							<label class="form-label">Last name</label>
+							<input type="text" name="lname" class="form-control">
+						</div>
+
+						<div class="col-md-4">
+							<label class="form-label">Last name</label>
+							<input type="text" name="lname" class="form-control">
+						</div>
+					</div>
+
+					<div class="input-group">
+						<span class="input-group-text">@</span>
+						<input type="text" name="" class="form-control" placeholder="username">
+					</div>
+
+					<div class="form-check">
+						<input type="checkbox" id="check1" class="form-check-input">
+						<label class="form-check-label" for="check1">Remember me</label>
+					</div>
+
+					<div class="form-check">
+						<input type="radio" name="gender" id="male" class="form-check-input">
+						<label class="form-check-label" for="male">Male</label>
+					</div>
+
+					<div class="forrm-floating mb-3">
+						<input type="email" class="form-control" placeholder="name@example.com" name="">
+
+						<label for="floatingEmail">Email address</label>
+					</div>
+
+				</form>
+	
+
+<!--4th main div -->	</div>
+<!--2nd  div -->	</div>
+<!--1st div -->	</div>
+
+
+
+
+		<script type="text/javascript" src="js/bootstrap.bundle.min.js"></script>
+		
+		<script type="text/javascript">
+			const tooltips = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+			tooltips.forEach(tooltip => {
+				new bootstrap.Tooltip(tooltip);
+			});
+		</script>
+</body>
+</html>
